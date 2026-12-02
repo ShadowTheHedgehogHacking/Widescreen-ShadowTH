@@ -1,7 +1,9 @@
 # Widescreen-ShadowTH
 
+> [!NOTE]
+> It has come to my attention the original aspect assumptions are actually wrong (they are slightly more thin/squashed than it should be). This mistake is fixed in [ShadowRecomp by FoxWorkshop](https://github.com/FoxWorkshop/ShadowRecomp/). Now that development has shifted there, this is considered feature complete (and has been for years).
 
-Modified files for proper widescreen support in Shadow The Hedgehog.
+Modified files for proper widescreen support in Shadow The Hedgehog (GameCube).
 
 
 Provides widescreen without any UI stretching weirdness or incorrect overlays.
